@@ -5,7 +5,7 @@ python-dotenv==1.0.1
 openai==1.55.3
 scikit-learn==1.5.2
 tenacity>=8.2.0,<8.4.0
-black==24.8.0
+black==26.3.1
 llama_index
 llama_hub[reddit,google_gsheets,twitter]
 llama-index-core==0.11.12
